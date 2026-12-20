@@ -1,0 +1,4 @@
+# System packages installed via apt on Streamlit Community Cloud (Debian/Ubuntu)
+tesseract-ocr
+tesseract-ocr-eng
+libglib2.0-0

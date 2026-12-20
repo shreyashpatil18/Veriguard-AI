@@ -1,0 +1,22 @@
+# VeriGuard AI – TruthEngine (Streamlit Community Cloud production dependencies)
+# Tested on Python 3.11. Do NOT add dev-only or heavy unused packages here.
+
+# Frontend
+streamlit>=1.40.0,<2.0.0
+plotly>=5.24.0,<8.0.0
+pandas>=2.2.0,<4.0.0
+numpy>=1.26.0,<3.0.0
+Pillow>=10.0.0,<14.0.0
+
+# PDF Processing & OCR Wrapper (requires tesseract-ocr in packages.txt)
+pymupdf>=1.24.0,<3.0.0
+pypdf>=5.0.0,<8.0.0
+pytesseract>=0.3.10,<1.0.0
+
+# Vector Search & Multi-Agent Workflow
+faiss-cpu>=1.8.0,<2.0.0
+langgraph>=0.2.0,<2.0.0
+
+# Configuration & HTTP
+python-dotenv>=1.0.0,<2.0.0
+requests>=2.31.0,<3.0.0
